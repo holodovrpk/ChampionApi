@@ -1,0 +1,6 @@
+@ChampionApi_HostAddress = http://localhost:5125
+
+GET {{ChampionApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
